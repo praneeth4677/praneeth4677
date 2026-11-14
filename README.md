@@ -1,4 +1,4 @@
-# Hi, I'm Praneeth 👋
+# Hi, I'm Naga Praneeth 👋
 
 ### Data Analytics | Python | SQL | Machine Learning
 
