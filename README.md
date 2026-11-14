@@ -74,7 +74,8 @@ Developed an image-classification project to classify railway-track surface imag
 ## 🤝 Connect With Me
 
 - **GitHub:** [@praneeth4677](https://github.com/praneeth4677)
-- **LinkedIn:** Add your LinkedIn profile URL
+- **LinkedIn:** [Naga Praneeth](https://www.linkedin.com/in/nagapraneeth24/)
+- **Discord:** `nagapraneeth`
 
 ---
 
