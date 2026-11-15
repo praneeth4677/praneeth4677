@@ -12,21 +12,29 @@ I'm an Information Technology graduate interested in turning data into meaningfu
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, SQL
+### Programming & Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,javascript,fastapi,django" />
+</p>
 
-**Data Analysis:** Pandas, NumPy, Exploratory Data Analysis (EDA), Data Cleaning
+### Data Analysis & Visualization
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,pandas" />
+  <img src="https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
 
-**Statistics:** Hypothesis Testing, Confidence Intervals, Statistical Analysis
+### Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
 
-**Data Visualization:** Power BI, Matplotlib, Seaborn
-
-**Machine Learning & Computer Vision:** TensorFlow, Keras, OpenCV
-
-**Frameworks:** FastAPI, Django, Flask, Streamlit
-
-**Databases:** MySQL, Firebase
-
-**Tools:** Git, GitHub, Visual Studio Code
+### Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,vscode" />
+</p>
 
 ## 🚀 Featured Projects
 
