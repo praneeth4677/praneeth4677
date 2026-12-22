@@ -13,28 +13,54 @@ I'm an Information Technology graduate interested in turning data into useful bu
 
 ## 🛠️ Technical Skills
 
-### Programming & Data Analysis
+### Programming & Web Development
 <p>
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,javascript,fastapi,django,flask,streamlit" alt="Python, HTML, CSS, JavaScript, FastAPI, Django, Flask, Streamlit" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
+</p>
+
+### Data Analysis & Statistics
+<p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
 </p>
 
-### SQL & Business Intelligence
+- Exploratory Data Analysis (EDA), data cleaning and validation
+- Hypothesis testing, confidence intervals, and statistical analysis
+
+### Machine Learning & Deep Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" alt="TensorFlow and OpenCV" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+</p>
+
+- Feature engineering, model training, hyperparameter tuning, and model evaluation
+
+### SQL, Business Intelligence & Data Tools
 <p>
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query" />
+  <img src="https://img.shields.io/badge/DAX-512BD4?style=for-the-badge" alt="DAX" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
 </p>
 
-### Machine Learning & Development
+- SQL joins, subqueries, CTEs, window functions, and cohort analysis
+
+### MLOps & Development Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,fastapi,django,streamlit,git,github,vscode" alt="TensorFlow, OpenCV, FastAPI, Django, Streamlit, Git, GitHub, VS Code" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode" alt="Docker, Git, GitHub, VS Code" />
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Optuna-3B5998?style=for-the-badge" alt="Optuna" />
+  <img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
+
+- Jupyter Notebook, Requests, and BeautifulSoup
 
 ## 🚀 Featured Projects
 
